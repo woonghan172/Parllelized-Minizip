@@ -1,0 +1,9 @@
+/home/woong_wsl/04.Introduction_to_Parallel_Computing/07.group_project_stuffs/minizip/build/CMakeFiles/minizip.dir
+/home/woong_wsl/04.Introduction_to_Parallel_Computing/07.group_project_stuffs/minizip/build/CMakeFiles/miniunz.dir
+/home/woong_wsl/04.Introduction_to_Parallel_Computing/07.group_project_stuffs/minizip/build/CMakeFiles/minizip_cli.dir
+/home/woong_wsl/04.Introduction_to_Parallel_Computing/07.group_project_stuffs/minizip/build/CMakeFiles/edit_cache.dir
+/home/woong_wsl/04.Introduction_to_Parallel_Computing/07.group_project_stuffs/minizip/build/CMakeFiles/rebuild_cache.dir
+/home/woong_wsl/04.Introduction_to_Parallel_Computing/07.group_project_stuffs/minizip/build/CMakeFiles/list_install_components.dir
+/home/woong_wsl/04.Introduction_to_Parallel_Computing/07.group_project_stuffs/minizip/build/CMakeFiles/install.dir
+/home/woong_wsl/04.Introduction_to_Parallel_Computing/07.group_project_stuffs/minizip/build/CMakeFiles/install/local.dir
+/home/woong_wsl/04.Introduction_to_Parallel_Computing/07.group_project_stuffs/minizip/build/CMakeFiles/install/strip.dir

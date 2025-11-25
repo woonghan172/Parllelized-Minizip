@@ -1,0 +1,3 @@
+/usr/local/lib/libminizip.a
+/usr/local/bin/miniunz
+/usr/local/bin/minizip_cli

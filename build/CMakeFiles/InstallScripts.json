@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/woong_wsl/04.Introduction_to_Parallel_Computing/07.group_project_stuffs/minizip/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

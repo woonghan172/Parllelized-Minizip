@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/minizip_cli.dir/minizip.c.o -o minizip_cli   -L/usr/lib/x86_64-linux-gnu/libz.so  -Wl,-rpath,/usr/lib/x86_64-linux-gnu/libz.so: libminizip.a /usr/lib/x86_64-linux-gnu/libz.so
